@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock, Paper, Scissors Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Rock Paper Scissors</h1>
+        </header>
+
+        <section class="score-display">
+            <div class="score-card">
+                <span id="playerPoints" class="points">0</span>
+                <span class="label">You</span>
+            </div>
+            <div class="score-card">
+                <span id="computerPoints" class="points">0</span>
+                <span class="label">Computer</span>
+            </div>
+        </section>
+
+        <section class="game-info">
+            <div id="playerScore" class="choice-display">You chose: ?</div>
+            <div id="computerScore" class="choice-display">Computer chose: ?</div>
+        </section>
+
+        <div id="scoreComment" class="comment-message">Choose your weapon to start!</div>
+
+        <section class="choices">
+            <button onclick="play('🪨')">🪨</button>
+            <button onclick="play('📃')">📃</button>
+            <button onclick="play('✂️')">✂️</button>
+        </section>
+
+        <footer>
+            <button id="resetButton" onclick="resetGame()">Reset Score</button>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

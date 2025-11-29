@@ -1,0 +1,151 @@
+:root {
+    --color-bg: #121212;
+    --color-accent: #ffd700;
+    --color-text-light: #e0e0e0;
+    --color-win: #4CAF50;
+    --color-lose: #F44336;
+    --color-tie: #2196F3;
+    --font-primary: 'Arial', sans-serif;
+    --border-radius: 12px;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text-light);
+    font-family: var(--font-primary);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px;
+    background: #1e1e1e;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+header h1 {
+    color: var(--color-accent);
+    text-align: center;
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+/* Score Board */
+.score-display {
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 0;
+    border-bottom: 2px solid rgba(255, 215, 0, 0.2);
+}
+
+.score-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.score-card .points {
+    color: var(--color-accent);
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.score-card .label {
+    font-size: 1rem;
+    color: var(--color-text-light);
+}
+
+/* Choice Buttons */
+.choices {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+}
+
+.choices button {
+    font-size: 3rem;
+    background-color: var(--color-bg);
+    color: var(--color-accent);
+    border: 3px solid var(--color-accent);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s;
+    width: 100px;
+    height: 100px;
+    line-height: 1;
+}
+
+.choices button:hover {
+    background-color: rgba(255, 215, 0, 0.1);
+}
+
+.choices button:active {
+    transform: scale(0.95);
+}
+
+/* Game Info and Comment */
+.game-info {
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.1rem;
+    color: var(--color-text-light);
+}
+
+.choice-display {
+    font-style: italic;
+    min-height: 20px;
+}
+
+#scoreComment {
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    min-height: 30px;
+}
+
+/* Dynamic Comment Styles */
+.comment-win {
+    color: var(--color-win);
+}
+
+.comment-lose {
+    color: var(--color-lose);
+}
+
+.comment-tie {
+    color: var(--color-tie);
+}
+
+/* Footer and Reset Button */
+footer {
+    text-align: center;
+    padding-top: 20px;
+}
+
+#resetButton {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: transparent;
+    color: var(--color-accent);
+    border: 2px solid var(--color-accent);
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#resetButton:hover {
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+}
